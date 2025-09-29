@@ -1,0 +1,23 @@
+[package]
+name = "rust-sandbox"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+bincode = { version = "2.0.1", features = ["serde"] }
+biscuit-auth = "6.0.0"
+byteorder = "1.5.0"
+clap = { version = "4.5.48", features = ["derive"] }
+heed = { version = "0.22.0", features = ["serde-rmp"] }
+heed-traits = "0.20.0"
+hex = "0.4.3"
+keyring = { version = "3.6.3", features = ["sync-secret-service"] }
+memmap2 = "0.9.8"
+rancor = "0.1.0"
+rkyv = "0.8.11"
+serde = { version = "1.0.226", features = ["derive"] }
+shared_memory = "0.12.4"
+sled = { version = "0.34.7", features = ["zstd"] }
+tarpc = "0.37.0"
+tempfile = "3.23.0"
