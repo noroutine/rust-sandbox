@@ -6,7 +6,7 @@ use heed::{
     types::{SerdeRmp, Str},
 };
 use memmap2::Mmap;
-use persisted_hm::solar::*;
+use rust_sandbox::solar::*;
 use rkyv::rancor::Error;
 
 type SolarSystem = Vec<Planet>;

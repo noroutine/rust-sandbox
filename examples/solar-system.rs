@@ -8,7 +8,7 @@ use heed::{
     types::{SerdeRmp, Str}, Database, EnvOpenOptions
 };
 use memmap2::Mmap;
-use persisted_hm::solar::Planet;
+use rust_sandbox::solar::Planet;
 use rkyv::rancor::Error;
 use shared_memory::*;
 
